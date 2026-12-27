@@ -3,7 +3,7 @@
 
 [![A cluttered Desktop on the left, the same Desktop sorted into Screenshots, Screen Recordings, Images and Documents folders on the right, with the Tidy icon in the middle](docs/poster.jpg)](https://tidy.here)
 
-A tidy Desktop in one click. Tidy sorts your Desktop and Downloads into folders, names screenshots by what's in them and sends duplicates to the Trash. Everything runs on your computer, and Undo puts it all back.
+A tidy Desktop in one click. Tidy sorts your Desktop and Downloads into folders, names screenshots by what's in them, and sends duplicates to the Trash. Everything runs on your computer, and Undo puts it all back.
 
 Website and download: [tidy.here](https://tidy.here). This is the code for Tidy on Mac, and Tidy for Windows is free in the [Microsoft Store](https://apps.microsoft.com/detail/9NCNGH05XNVV), with its code at [benjilx/tidy-windows](https://github.com/benjilx/tidy-windows). Free and open source; if Tidy helps, a star on this repo helps other people find it.
 
@@ -118,9 +118,12 @@ scripts/release.sh
   - `Naming`: reading screenshots and downloads and naming them (Vision and Apple's on-device model).
   - `Screenshots`: hearing a screenshot as it's taken, macOS's thumbnail, and drags out of it.
   - `Cleanup`: Tidy Desktop, Tidy Downloads, Tidy Storage and the review windows.
-  - `Desktop`: lining up Desktop icons and the animation of files flying into folders.
-  - `Finder`: merging Finder windows and Finder tags.
+  - `Desktop`: lining up Desktop icons, the animation of files flying into folders, Dust, Leaf Blower, and Hourglass.
+  - `Finder`: merging Finder windows, Finder tags, Vacuum Seal, Unseal, One PDF, and Shake.
+  - `Magnet`: the magnet that gathers every file of one kind.
+  - `Notch`: the notch's cards, notices, drops, and recent files.
   - `Notes`: Tidy Notes.
+  - `Swish`: crumpling files into paper balls and shooting them into the Trash.
   - `UI`: the menu, the card and notices, the welcome and Settings windows, and the brand marks.
 - `Tests/TidyCoreTests`: tests for TidyCore.
 - `scripts`: build, release, demo folder and app icon.
